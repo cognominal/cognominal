@@ -9,6 +9,7 @@
 - 💿 **Distro:** [Omarchy](https://omarchy.org/)
 - 💻 **Terminal:** [tuios](https://tuios.dev/), an agent-aware terminal multiplexer, inside [Ghostty](https://ghostty.org/)
 - 📝 **Editor:** [LazyVim](https://lazyvim-ambitious-devs.phillips.codes/)
+- 🗺️ **Workflow:** [workflow.pdf](https://github.com/cognominal/gendocs/blob/main/workflow.pdf), how these tools fit together: worktrees, a one-key session launcher, agents. Tentative and evolving.
 
 ### 🤖 AI
 
